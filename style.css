@@ -1,1 +1,156 @@
 
+body {
+    margin: 0;
+    padding: 24px;
+    background-color: #f3f5f7;
+    color: #20242a;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+
+h1 {
+    color: #152b4a;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+
+h2 {
+    color: #1f5a91;
+    border-bottom: 2px solid #1f5a91;
+    padding-bottom: 8px;
+}
+
+#products > h2 {
+    color: #a34b12;
+}
+
+
+main p {
+    font-size: 16px;
+}
+
+
+nav ul {
+    padding: 0;
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 16px;
+}
+
+
+a {
+    color: #075eaa;
+    text-decoration: none;
+}
+
+
+a:hover {
+    color: #b43c25;
+    text-decoration: underline;
+}
+
+
+ul,
+ol {
+    padding-left: 28px;
+}
+
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #ffffff;
+    border-radius: 8px;
+}
+
+
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+.product {
+    flex: 1 1 220px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #d7dce2;
+    border-radius: 10px;
+}
+
+
+.featured {
+    border: 3px solid #e49b26;
+    background-color: #fff8e8;
+}
+
+.product-title {
+    color: #153f6b;
+}
+
+
+.price {
+    font-weight: bold;
+    color: #26723b;
+}
+
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1f5a91;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+
+button:hover:not(:disabled) {
+    background-color: #143b61;
+}
+
+
+button:disabled {
+    background-color: #a7adb4;
+    color: #ffffff;
+    cursor: not-allowed;
+}
+
+
+.product:first-child {
+    border-top: 5px solid #e49b26;
+}
+
+.product:last-child {
+    border-bottom: 5px solid #7a8795;
+}
+
+.product-title::first-letter {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    max-width: 100%;
+    padding: 8px;
+    border: 1px solid #aab2bc;
+    border-radius: 4px;
+}
+
+form,
+fieldset {
+    margin-bottom: 20px;
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid #c9cfd6;
+}
