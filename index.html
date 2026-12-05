@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My complete HTML Foundations practical assessment.">
+    <meta name="author" content="Webwave">
+    <title>HTML Foundations Final Assessment</title>
+</head>
+<body>
+
+    <header>
+        <h1>My HTML Foundations Assessment</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+<section id="products">
+    <h2>Featured Products</h2>
+
+    <div class="product-list">
+        <article class="product featured">
+            <h3 class="product-title">Laptop</h3>
+            <p>A reliable laptop for work, study, and everyday tasks.</p>
+            <p class="price">₦450,000</p>
+            <button type="button">Buy Laptop</button>
+        </article>
+
+        <article class="product">
+            <h3 class="product-title">Keyboard</h3>
+            <p>A comfortable keyboard for typing and productivity.</p>
+            <p class="price">₦25,000</p>
+            <button type="button">Buy Keyboard</button>
+        </article>
+
+        <article class="product">
+            <h3 class="product-title">Mouse</h3>
+            <p>A responsive mouse for accurate everyday navigation.</p>
+            <p class="price">₦12,000</p>
+            <button type="button" disabled>Currently Unavailable</button>
+        </article>
+    </div>
+</section>
+        <section id="home">
+            <h2>Welcome to My Website</h2>
+
+            <p>
+                Welcome to my HTML Foundations practical assessment.
+                This project demonstrates my understanding of basic
+                HTML document structure and semantic elements.
+            </p>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                I am learning web development and improving my skills
+                in creating and structuring webpages using HTML.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Frontend Development</h2>
+
+            <p>
+                Frontend development involves building the part of an
+                application users interact with.
+            </p>
+
+            <p>Things frontend developers learn:</p>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <h3>My Learning Steps</h3>
+
+            <ol>
+                <li>Understand HTML document structure.</li>
+                <li>Learn how to create and organise webpage content.</li>
+                <li>Understand navigation and hyperlinks.</li>
+                <li>Learn how to create accessible forms.</li>
+            </ol>
+
+            <h3>HTML Terms</h3>
+
+            <dl>
+                <dt>HTML</dt>
+                <dd>A markup language used to structure webpage content.</dd>
+
+                <dt>Element</dt>
+                <dd>A part of an HTML document, usually made up of a start tag, content, and an end tag.</dd>
+
+                <dt>Attribute</dt>
+                <dd>Additional information provided within an HTML element's opening tag.</dd>
+            </dl>
+
+            <h3>Project Image</h3>
+
+            <figure>
+                <img
+                    src="img.jpeg" alt="A photograph of me working on a computer"
+                    width="400"
+                    height="300"
+                >
+                <figcaption>
+                    My learning journey in web development.
+                </figcaption>
+            </figure>
+
+            <h3>Useful Learning Resource</h3>
+
+            <p>
+                I use
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+                    MDN Web Docs
+                </a>
+                to learn more about HTML.
+            </p>
+
+            <p>
+                <a href="#home">Return to the top of the page</a>
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="name">Name:</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="email">Email:</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone:</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            required
+                        >
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Message Information</legend>
+
+                    <p>
+                        <label for="subject">Subject:</label>
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="message">Message:</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            cols="30"
+                            required
+                        ></textarea>
+                    </p>
+                </fieldset>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My HTML Foundations Assessment.</p>
+    </footer>
+
+</body>
+</html>
